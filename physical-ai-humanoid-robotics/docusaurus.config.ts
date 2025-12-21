@@ -15,16 +15,18 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://Asad-Ur-Rehman25.github.io',
+  url: 'https://Asad-Ur-Rehman25.github.io', // The URL for your deployed site
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/Ai-Physical-Book-/',
+  baseUrl: '/Ai-Physical-Book-/', // The base URL for your project on GitHub Pages
+
+  // This setting ensures that all URLs have a trailing slash, which is recommended
+  // for compatibility with GitHub Pages and avoids potential SEO issues.
   trailingSlash: true,
 
-
   // GitHub pages deployment config.
-  organizationName: 'Asad-Ur-Rehman25', // Usually your GitHub org/user name.
-  projectName: 'Ai-Physical-Book-', // Usually your repo name.
+  organizationName: 'Asad-Ur-Rehman25', // Your GitHub org/user name.
+  projectName: 'Ai-Physical-Book-', // Your repo name.
 
   onBrokenLinks: 'throw',
 
@@ -42,7 +44,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
+          // The "edit this page" link will point to this URL
           editUrl:
             'https://github.com/Asad-Ur-Rehman25/Ai-Physical-Book-/tree/main/physical-ai-humanoid-robotics/',
         },
@@ -52,7 +54,7 @@ const config: Config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
+          // The "edit this page" link for blog posts
           editUrl:
             'https://github.com/Asad-Ur-Rehman25/Ai-Physical-Book-/tree/main/physical-ai-humanoid-robotics/',
           // Useful options to enforce blogging best practices
